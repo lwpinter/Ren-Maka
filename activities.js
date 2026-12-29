@@ -3,7 +3,7 @@ const outings = [
   [
     "gift",
     "🎁",
-    "The $10 Gift Challenge",
+    "The $20 Gift Challenge",
     "012",
     10,
     10,
