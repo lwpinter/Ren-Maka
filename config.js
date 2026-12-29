@@ -1,7 +1,7 @@
 const CONFIG = {
   developer: false,
   invitationURL: "",
-  names: ["Kai", "Leilani"],
+  names: ["Ren", "Maka"],
   nicknames: ["Captain", "Co-pilot"],
   colors: ["#ff7676", "#7ed6c4"],
   foods: ["Shave ice", "Musubi"],
