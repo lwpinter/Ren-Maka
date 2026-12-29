@@ -1,0 +1,1 @@
+Optional local audio belongs here. In config.js set music, sounds.tick or sounds.win to the relative path of a file you have permission to use. Default effects are made with Web Audio. No soundtrack is bundled.
